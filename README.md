@@ -59,7 +59,7 @@ GUI app: add the cask to `darwin/homebrew.nix`. CLI tool: add the package to
 
 **Do not set `homebrew.onActivation.cleanup = "zap"`.** This repo deliberately
 does not declare every app in `/Applications` — Office, Xcode, Adobe, Steam,
-AdGuard, VLC and about twenty others are installed by hand. `zap` uninstalls
+AdGuard and about twenty others are installed by hand. `zap` uninstalls
 anything undeclared.
 
 ## CLI subscriptions

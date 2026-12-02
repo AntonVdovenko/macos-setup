@@ -7,7 +7,7 @@
       autoUpdate = false;
       upgrade = false;
       # MUST stay "none". "zap" would uninstall the ~25 apps in /Applications
-      # that this repo does not declare (Office, Xcode, Adobe, Steam, VLC, ...).
+      # that this repo does not declare (Office, Xcode, Adobe, Steam, ...).
       cleanup = "none";
     };
 
@@ -30,6 +30,10 @@
       # Cask name is "hiddenbar", not "hidden-bar". Note this installs the
       # GitHub release; the source machine's copy came from the App Store.
       "hiddenbar"
+
+      # Networking & media
+      "tailscale-app"
+      "vlc"
 
       # Fonts
       "font-jetbrains-mono"

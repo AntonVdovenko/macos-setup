@@ -14,6 +14,7 @@ Everything a fresh `just switch` cannot do. Roughly 15 minutes.
 ## Apps needing a sign-in
 
 - [ ] Slack, Telegram, Discord, WhatsApp, Claude, ChatGPT
+- [ ] Open Tailscale, approve the macOS network prompts, and sign in to your tailnet.
 - [ ] VS Code — sign in to Settings Sync if you use it
 
 ## Apps this repo does not install
@@ -23,7 +24,7 @@ whichever you still want:
 
 Microsoft Office (Word, Excel, PowerPoint, OneNote, Outlook), Xcode, Adobe
 Acrobat, OneDrive, Grammarly, Obsidian, Steam, AdGuard, Clash Verge, AWS VPN
-Client, VLC, Folx, Google Chrome, Cursor, Portal, Wallspace, Syncthing.
+Client, Folx, Google Chrome, Cursor, Portal, Wallspace, Syncthing.
 
 ## macOS settings not managed here
 
