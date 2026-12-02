@@ -37,7 +37,7 @@ else
 fi
 
 echo "== CLI tools on PATH =="
-for c in bat eza fd rg jq gh nvim tmux go node uv mise gcloud aws lazygit zoxide oh-my-posh yazi just; do
+for c in bat eza fd rg jq gh git-lfs nvim tmux go node uv mise gcloud aws lazygit zoxide oh-my-posh yazi just; do
   command -v "$c" >/dev/null 2>&1 && ok "$c" || bad "$c not on PATH"
 done
 

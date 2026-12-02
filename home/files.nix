@@ -6,6 +6,12 @@ in
   home.file = {
     ".aerospace.toml".source = "${dotfiles}/aerospace/aerospace.toml";
     ".tmux.conf".source = "${dotfiles}/tmux/tmux.conf";
+    ".local/bin/agent-profile" = {
+      source = ../scripts/agent-profile;
+      executable = true;
+    };
+    ".agents/skills/register-agent-profile/SKILL.md".source = ../skills/register-agent-profile/SKILL.md;
+    ".claude/skills/register-agent-profile/SKILL.md".source = ../skills/register-agent-profile/SKILL.md;
   };
 
   xdg.configFile = {

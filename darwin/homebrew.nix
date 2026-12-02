@@ -1,4 +1,4 @@
-{ ... }:
+{ host, lib, ... }:
 {
   homebrew = {
     enable = true;
@@ -7,7 +7,7 @@
       autoUpdate = false;
       upgrade = false;
       # MUST stay "none". "zap" would uninstall the ~25 apps in /Applications
-      # that this repo does not declare (Office, Xcode, Adobe, Steam, VLC, ...).
+      # that this repo does not declare (Office, Xcode, Adobe, Steam, ...).
       cleanup = "none";
     };
 
@@ -31,6 +31,10 @@
       # GitHub release; the source machine's copy came from the App Store.
       "hiddenbar"
 
+      # Networking & media
+      "tailscale-app"
+      "vlc"
+
       # Fonts
       "font-jetbrains-mono"
       "font-meslo-lg-nerd-font"
@@ -46,6 +50,9 @@
       "telegram"
       "discord"
       "whatsapp"
+    ] ++ lib.optionals (host.system == "aarch64-darwin") [
+      "herdr-app"
+      "vorssaint" # Requires macOS 14 or later.
     ];
 
     masApps = { };
