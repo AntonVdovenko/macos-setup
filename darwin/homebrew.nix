@@ -46,7 +46,10 @@
       "telegram"
       "discord"
       "whatsapp"
-    ] ++ lib.optional (host.system == "aarch64-darwin") "herdr-app";
+    ] ++ lib.optionals (host.system == "aarch64-darwin") [
+      "herdr-app"
+      "vorssaint" # Requires macOS 14 or later.
+    ];
 
     masApps = { };
   };
