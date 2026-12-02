@@ -1,4 +1,4 @@
-{ ... }:
+{ host, lib, ... }:
 {
   homebrew = {
     enable = true;
@@ -46,7 +46,7 @@
       "telegram"
       "discord"
       "whatsapp"
-    ];
+    ] ++ lib.optional (host.system == "aarch64-darwin") "herdr-app";
 
     masApps = { };
   };

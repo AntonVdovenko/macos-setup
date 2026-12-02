@@ -62,6 +62,29 @@ does not declare every app in `/Applications` — Office, Xcode, Adobe, Steam,
 AdGuard, VLC and about twenty others are installed by hand. `zap` uninstalls
 anything undeclared.
 
+## CLI subscriptions
+
+After setup, ask Claude Code or Codex to “register a Claude subscription named
+studio,” or run the command yourself. Pick a name for each account on this Mac.
+
+```sh
+agent-profile add claude studio
+claude-studio auth login
+claude-studio auth status
+
+agent-profile add codex studio
+codex-studio login
+codex-studio login status
+```
+
+Repeat with another name whenever you add a subscription. Plain `claude` and
+`codex` use their usual defaults. Named commands work in a terminal or as a
+custom command in Herdr. Each uses its own `~/.claude-work-<name>` or
+`~/.codex-work-<name>` for account state and history. An existing profile at
+that path is reused. The launchers live in `~/.local/bin` and work immediately
+after registration. If an old Zsh alias has the same name, `type -a <command>`
+shows which one the shell will run.
+
 ## Notes
 
 - **Determinate Nix, not upstream.** The installer ships only Determinate Nix
