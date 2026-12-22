@@ -41,8 +41,11 @@ Client, Folx, Google Chrome, Cursor, Portal, Wallspace, Syncthing.
 - tmux plugins are installed by Nix at pinned revisions — `prefix + I` is NOT
   needed and would only re-clone them at newer versions.
 - Saved tmux sessions do not transfer. Continuum starts saving fresh.
-- Hidden Bar comes from the Homebrew cask (the GitHub release), whereas the old
-  machine had the App Store build. Same app, different distribution.
+- On macOS 27 and later, use the Homebrew build of Hidden Bar to hide menu
+  bar icons. Setup installs it automatically. For a standalone install, run
+  `brew install --cask hiddenbar`. Open Hidden Bar and grant Accessibility
+  access when prompted. If you previously used the App Store build, Hidden
+  Bar offers to import your settings. [Upstream installation guide](https://github.com/consolelabs/hidden#using-homebrew)
 - Telegram comes from the `telegram` cask, whereas the old machine ran
   "Telegram Lite" from the App Store.
 
