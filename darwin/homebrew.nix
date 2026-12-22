@@ -27,8 +27,7 @@
       "dbeaver-community"
       "orbstack"
       "nikitabobko/tap/aerospace"
-      # Cask name is "hiddenbar", not "hidden-bar". Note this installs the
-      # GitHub release; the source machine's copy came from the App Store.
+      # The Homebrew build supports hiding menu bar icons on macOS 27+.
       "hiddenbar"
 
       # Networking & media

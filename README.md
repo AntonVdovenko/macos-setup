@@ -5,6 +5,10 @@ home-manager for the user environment, and Homebrew for apps.
 
 ## Fresh machine
 
+If this Mac already has the App Store copy of Hidden Bar, quit it and move
+`/Applications/Hidden Bar.app` to the Trash before running setup. This frees
+the path for Homebrew to install the build used on macOS 27 and later.
+
 ```sh
 xcode-select --install
 curl --proto '=https' --tlsv1.2 -sSf -L https://install.determinate.systems/nix | sh -s -- install --no-confirm
